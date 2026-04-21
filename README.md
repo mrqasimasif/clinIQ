@@ -8,7 +8,7 @@ matching trials using plain English. A natural language query is parsed into
 structured filters by an LLM, matched against 800+ live trials using a 
 two-stage retrieval pipeline, and returned with a conversational explanation.
 
-**Live demo:** https://cliniq.vercel.app
+**Live demo:** Coming Soon
 
 ---
 
