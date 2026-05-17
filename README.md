@@ -61,4 +61,5 @@ docker compose up --build
 
 ---
 
-## Project structure
+## Future Direction
+Building a bidirectaionl conversational conversational clinical trial system that will allow both researchers and participants search for the relevant studies to particiapts. The query will be done at real time on live database instead of the local records, cache the results and give the top matching results. [Unpublished Resarch Study - full version will be released  after publication]
