@@ -5,7 +5,7 @@
 
 ClinIQ is an AI-powered search system that lets clinical researchers find 
 matching trials using plain English. A natural language query is parsed into 
-structured filters by an LLM, matched against 800+ live trials using a 
+structured filters by an LLM, matched against live trials using a 
 two-stage retrieval pipeline, and returned with a conversational explanation.
 
 **Live demo:** Coming Soon
